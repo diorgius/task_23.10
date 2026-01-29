@@ -24,7 +24,7 @@
         {
             echo $this->skill . PHP_EOL;
         }
-            public function signal()
+        public function signal()
         {
             echo 'BEEP' . PHP_EOL;
         }
@@ -88,7 +88,7 @@
     $tank = new Tanks();
     $specialvehicle = new SpecialVehicles();
 
-    $transport = $tank;
+    $transport = $car;
 
     echo $transport->salon . PHP_EOL;
     $transport->signal();
